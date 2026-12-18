@@ -8,6 +8,8 @@ The portal takes a team from its first invitation to a reviewed submission. Admi
 
 Admins open and close event phases from a single configuration screen.
 
+![VisionHack 2026 submission portal sign-in page, rendered locally](docs/sign-in.webp)
+
 ## Roles
 
 | Role | Can do |
