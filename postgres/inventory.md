@@ -1,3 +1,5 @@
+> **Historical PostgreSQL migration reference.** For the current application use [SQLite](../sqlite/schema.sql) and the [setup guide](../README.md#local-setup). The instructions below describe the retired backend only.
+
 # PostgreSQL inventory
 
 What the app stores, and which module owns each table. The schema itself is
